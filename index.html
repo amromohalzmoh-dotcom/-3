@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>دليل مقابلات العمل التقنية</title>
+
+<!-- خط عربي -->
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg: #0d0f14;
+  --surface: #13161d;
+  --text: #e8eaf0;
+}
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  direction: rtl;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Cairo', sans-serif;
+  line-height: 1.8;
+}
+
+/* Layout */
+.layout {
+  display: flex;
+  flex-direction: row-reverse;
+  min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 250px;
+  background: var(--surface);
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  padding: 20px;
+}
+
+/* Content */
+.content {
+  margin-right: 260px;
+  padding: 30px;
+}
+
+/* Text */
+h1, h2 {
+  margin-bottom: 15px;
+}
+
+p {
+  margin-bottom: 10px;
+}
+
+/* Links */
+a {
+  color: #4ea1ff;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="layout">
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h2>القائمة</h2>
+    <p><a href="#">الرئيسية</a></p>
+    <p><a href="#">الدروس</a></p>
+    <p><a href="#">المقابلات</a></p>
+  </div>
+
+  <!-- Content -->
+  <div class="content">
+    <h1>مرحباً 👋</h1>
+    <p>هذا موقع عربي كامل يدعم الاتجاه من اليمين إلى اليسار.</p>
+    <p>يمكنك الآن استخدامه مباشرة بدون أي تعديل.</p>
+  </div>
+
+</div>
+
+</body>
+</html>
